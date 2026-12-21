@@ -7,10 +7,11 @@ import './index.css'
 // import UseCallbackDemo from './UseCallBackDemo'
 // import UseContexDemo from './UseContext'
 // import UseRefDemo2 from './UseRefDemo'
-import UseReducerDemo from './UseReducerDemo'
+// import UseReducerDemo from './UseReducerDemo'
+import UseImperativeDemo from './UseImperativeDemo'
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
-    <UseReducerDemo />
+    <UseImperativeDemo />
   </StrictMode>,
 )
