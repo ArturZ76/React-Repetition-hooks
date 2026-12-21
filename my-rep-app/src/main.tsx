@@ -5,10 +5,12 @@ import './index.css'
 // import DemoUseEffect from './UseEffect';
 // import DemoUseMemo from './UseMemo';
 // import UseCallbackDemo from './UseCallBackDemo'
-import UseContexDemo from './UseContext'
+// import UseContexDemo from './UseContext'
+// import UseRefDemo2 from './UseRefDemo'
+import UseReducerDemo from './UseReducerDemo'
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
-    <UseContexDemo />
+    <UseReducerDemo />
   </StrictMode>,
 )
