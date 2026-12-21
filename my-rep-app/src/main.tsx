@@ -9,10 +9,11 @@ import './index.css'
 // import UseRefDemo2 from './UseRefDemo'
 // import UseReducerDemo from './UseReducerDemo'
 // import UseImperativeDemo from './UseImperativeDemo'
-import UseTransitionDemo from './UseTransitionDemo'
+// import UseTransitionDemo from './UseTransitionDemo'
+import UseDeferedValueDemo from './UseDefferValueDemo'
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
-    <UseTransitionDemo />
+    <UseDeferedValueDemo />
   </StrictMode>,
 )
