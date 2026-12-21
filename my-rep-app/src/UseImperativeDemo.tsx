@@ -3,6 +3,11 @@ import { useRef } from 'react';
 import TextInput, { type TextInputRef } from './components/TextInput';
 import Counter, { type CounterRef } from './components/Counter';
 
+//useImperativeHandle to hook w React, który pozwala dostosować 
+// i ograniczyć obiekt (uchwyt) udostępniany komponentowi nadrzędnemu przez ref. 
+// Zamiast przekazywać rodzicowi dostęp do całego węzła DOM komponentu podrzędnego, 
+// możesz wystawić na zewnątrz tylko wybrane metody, na przykład focus() czy reset().
+
 export default function UseImperativeDemo() {
     const inputRef = useRef<TextInputRef>(null);
 
