@@ -10,10 +10,12 @@ import './index.css'
 // import UseReducerDemo from './UseReducerDemo'
 // import UseImperativeDemo from './UseImperativeDemo'
 // import UseTransitionDemo from './UseTransitionDemo'
-import UseDeferedValueDemo from './UseDefferValueDemo'
+// import UseDeferedValueDemo from './UseDefferValueDemo'
+// import UseLayoutEffectDemo from './UseLayoutEffectDemo'
+import NewsletterForm from './UseActionStateDemo'
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
-    <UseDeferedValueDemo />
+    <NewsletterForm />
   </StrictMode>,
 )
