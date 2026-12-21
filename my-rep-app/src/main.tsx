@@ -8,10 +8,11 @@ import './index.css'
 // import UseContexDemo from './UseContext'
 // import UseRefDemo2 from './UseRefDemo'
 // import UseReducerDemo from './UseReducerDemo'
-import UseImperativeDemo from './UseImperativeDemo'
+// import UseImperativeDemo from './UseImperativeDemo'
+import UseTransitionDemo from './UseTransitionDemo'
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
-    <UseImperativeDemo />
+    <UseTransitionDemo />
   </StrictMode>,
 )
