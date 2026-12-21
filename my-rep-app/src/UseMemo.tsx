@@ -7,6 +7,10 @@ export default function DemoUseMemo() {
     const [count, setCount] = useState(0);
     const [items] = useState(initialItems);
 
+    //useMemo to hook w React, który zapamiętuje wynik kosztownych obliczeń pomiędzy kolejnymi renderowaniami komponentu, 
+    // dopóki nie zmienią się jego zależności. 
+    // Dzięki temu unika ponownego przeliczania tych samych danych przy każdym odświeżeniu widoku, co poprawia wydajność aplikacji.
+
     const selectedItem = useMemo(() => items.find((item) => item.isSelected), [items]);
 
     const selectedItemCount = useMemo(() => items.find((item) => item.id === count), [count]);

@@ -3,6 +3,11 @@ import { useEffect, useState } from "react";
 export default function DemoUseEffect() {
     const [count, setCount] = useState(0);
 
+    //useEffect to hook w React, który pozwala wykonywać tzw. efekty uboczne (np. pobieranie danych z API, 
+    // nasłuchiwanie zdarzeń czy zmianę tytułu strony) po wyrenderowaniu komponentu. 
+    // Możesz w nim dokładnie określić, kiedy kod ma się uruchomić ponownie (na podstawie zmian w tablicy zależności) 
+    // oraz jak posprzątać zasoby przed usunięciem komponentu.
+    
     useEffect(() => {
         console.log(`The count is: ${count}`);
 
